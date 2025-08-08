@@ -1,0 +1,7 @@
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\obj\Debug\Banco_de_Dados.csprojResolveAssemblyReference.cache
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\obj\Debug\Banco_de_Dados.MainForm.resources
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\obj\Debug\Banco_de_Dados.csproj.GenerateResource.Cache
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\bin\Debug\Banco_de_Dados.exe
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\bin\Debug\Banco_de_Dados.pdb
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\obj\Debug\Banco_de_Dados.exe
+D:\SharpDevelop\Banco_de_Dados\Banco_de_Dados\obj\Debug\Banco_de_Dados.pdb
